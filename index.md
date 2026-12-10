@@ -105,6 +105,6 @@ The header shows Shopify's account icon. Customers can sign in without leaving t
 
 ## Support
 - Documentation: [https://appiallc.github.io/ovelle-docs/](https://appiallc.github.io/ovelle-docs/)
-- Support: [jp738317@gmail.com](mailto:jp738317@gmail.com), replies within 2 business days
+- Support: [contact form](https://appiallc.github.io/ovelle-docs/support.html) or [jp738317@gmail.com](mailto:jp738317@gmail.com), replies within 2 business days
 
 Before contacting support, please include your store URL and a description or screenshot of the issue.
